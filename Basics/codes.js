@@ -11,3 +11,8 @@ console.table ([userName,userBranch,userId,userPass])
 /*
 prefer not to use var because of function block and block scope
 */
+
+"use strict"; //treat all js code as newer version 
+
+
+
